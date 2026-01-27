@@ -21,7 +21,8 @@
 | Graphics
 | **Python**
 | Mathematics
-| Cybersecurity |
+| Cybersecurity
+| C++ |
 
 ■ I generally learn anything that intrigues me, as the world is truly too large for my curiosity. ■
 
