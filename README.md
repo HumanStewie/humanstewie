@@ -18,11 +18,11 @@
 </div>
 
 ## Stuff I like
-| Graphics
-| **Python**
+| **Graphics**
+| Python
 | Mathematics
 | Cybersecurity
-| C++ |
+| **C++** |
 
 ■ I generally learn anything that intrigues me, as the world is truly too large for my curiosity. ■
 
